@@ -4,7 +4,7 @@
 
 💻 Passionate about building web applications, solving real-world problems, and continuously improving my software development skills.
 
-🚀 Currently looking for a **Summer Internship** where I can learn, contribute, and grow as a developer.
+ Currently looking for a **Summer Internship** where I can learn, contribute, and grow as a developer.
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 🚀 Projects
+##  Projects
 
 ### 🛒 DEVstore
 A complete e-commerce website built with **PHP, MySQL, HTML, CSS, Bootstrap and JavaScript**.
@@ -36,7 +36,7 @@ A desktop word guessing game developed with **Python** and **Tkinter**.
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 - Modern JavaScript
 - PHP & MySQL Best Practices
